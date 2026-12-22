@@ -1,0 +1,10 @@
+# Secrets and local runtime state — never commit these.
+.env
+.env.*
+*.key
+*.pem
+*keypair*.json
+credentials
+.bot-state.json
+node_modules/
+output/
